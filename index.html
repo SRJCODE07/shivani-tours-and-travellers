@@ -21,6 +21,8 @@
     content="24/7 AC Hyundai Aura CNG cabs in Pune for airport transfers, one-way drops, and family tours. Instant WhatsApp booking."
   />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://srjcode07.github.io/shivani-tours-and-travellers/assets/Shivani_Logo.png" />
+  <link rel="icon" type="image/png" href="assets/Shivani_Logo.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -29,7 +31,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=3" />
   <script src="script.js" defer></script>
 
   <script type="application/ld+json">
@@ -57,7 +59,8 @@
   <header class="site-header" id="top">
     <div class="container nav-wrap">
       <a href="#top" class="brand">
-        Shivani <span>Tours &amp; Travellers</span>
+        <img src="assets/Shivani_Logo.png" alt="Shivani Tours and Travellers Logo" class="brand-logo" />
+        <span>Shivani <em>Tours &amp; Travellers</em></span>
       </a>
 
       <button
@@ -73,6 +76,7 @@
         <a href="#services">Services</a>
         <a href="#routes">Routes</a>
         <a href="#fleet">Fleet</a>
+        <a href="#gallery">Gallery</a>
         <a href="#fare">Fare Estimate</a>
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
@@ -296,18 +300,12 @@
         <div class="fleet-card">
           <div class="fleet-visual">
             <span class="plate-badge">MH Commercial Yellow Plate</span>
-            <div class="car-graphic" aria-hidden="true">
-              <svg viewBox="0 0 220 90" width="200" height="82" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M26 56L42 30C46 24 53 20 62 20H142C152 20 160 25 166 33L182 52H196C203 52 208 57 208 64V68H14V62C14 58 19 56 26 56Z" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
-                <path d="M54 28H102V48H39L54 28Z" fill="#bae6fd"/>
-                <path d="M110 28H143C149 28 154 31 158 36L167 48H110V28Z" fill="#bae6fd"/>
-                <circle cx="56" cy="69" r="14" fill="#0f172a"/>
-                <circle cx="56" cy="69" r="6" fill="#cbd5e1"/>
-                <circle cx="166" cy="69" r="14" fill="#0f172a"/>
-                <circle cx="166" cy="69" r="6" fill="#cbd5e1"/>
-                <rect x="92" y="55" width="34" height="9" rx="2" fill="#facc15" stroke="#0f172a" stroke-width="1.5"/>
-              </svg>
-            </div>
+            <img
+              src="assets/Car.png"
+              alt="White Hyundai Aura AC CNG Sedan - Shivani Tours and Travellers Pune"
+              class="fleet-photo"
+              loading="lazy"
+            />
             <p class="fleet-caption">White Hyundai Aura AC CNG Sedan</p>
           </div>
 
@@ -338,8 +336,50 @@
       </div>
     </section>
 
+    <!-- Customer & Trip Gallery -->
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <h2>Customer &amp; Trip Gallery</h2>
+          <p>Real journeys, happy travellers, and well-maintained rides across Maharashtra and beyond.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="assets/gallery-1.jpg" alt="Outstation family trip with Shivani Tours and Travellers" loading="lazy" />
+            <figcaption>Pune to Mahabaleshwar Family Trip</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="assets/gallery-2.jpg" alt="Mumbai Airport drop service from Pune" loading="lazy" />
+            <figcaption>On-Time Mumbai Airport Transfer</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="assets/gallery-3.jpg" alt="Shirdi pilgrimage tour cab from Pune" loading="lazy" />
+            <figcaption>Shirdi &amp; Shani Shingnapur Darshan</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="assets/gallery-4.jpg" alt="Clean AC Hyundai Aura interior and seating" loading="lazy" />
+            <figcaption>Clean &amp; Comfortable AC Cabin</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="assets/gallery-5.jpg" alt="Lonavala weekend sightseeing ride" loading="lazy" />
+            <figcaption>Lonavala &amp; Khandala Weekend Getaway</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="assets/gallery-6.jpg" alt="Indore Ujjain Omkareshwar spiritual tour" loading="lazy" />
+            <figcaption>Ujjain &amp; Omkareshwar Spiritual Tour</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <!-- Interactive Fare Estimator -->
-    <section class="section section-alt" id="fare">
+    <section class="section" id="fare">
       <div class="container">
         <div class="section-head">
           <h2>Quick Fare Estimator</h2>
@@ -351,15 +391,15 @@
             <div class="form-group">
               <label for="est-trip">Select Trip Type</label>
               <select id="est-trip">
-                <option value="roundtrip">Outstation Round Trip (Approx. &#8377;12/km, min 250 km)</option>
-                <option value="oneway">Intercity One-Way Drop (Approx. &#8377;14/km, min 150 km)</option>
-                <option value="local">Pune Local 8 Hr / 80 Km Package (Base &#8377;1,800)</option>
+                <option value="roundtrip">Outstation Round Trip (Approx. &#8377;14/km, min 300 km)</option>
+                <option value="oneway">Intercity One-Way Drop (Approx. &#8377;15/km, min 150 km)</option>
+                <option value="local">Pune Local 8 Hr / 80 Km Package (Base &#8377;2,100)</option>
               </select>
             </div>
 
             <div class="form-group">
               <label for="est-km">Estimated Distance (km)</label>
-              <input type="number" id="est-km" value="250" min="10" max="3000" step="10" />
+              <input type="number" id="est-km" value="300" min="10" max="3000" step="10" />
             </div>
           </div>
 
@@ -367,7 +407,7 @@
             <span class="est-label">Approximate Fare</span>
             <div class="est-price" id="est-result">&#8377;3,000</div>
             <p class="est-note" id="est-note">
-              Estimated for 250 km round trip. Toll, parking, state tax &amp; night driver allowance extra as applicable.
+              Estimated for 300 km round trip. Toll, parking, state tax &amp; night driver allowance extra as applicable.
             </p>
             <button class="btn btn-whatsapp" id="est-whatsapp-btn" type="button">
               Confirm Exact Fare on WhatsApp
@@ -378,7 +418,7 @@
     </section>
 
     <!-- Why Choose Us -->
-    <section class="section">
+    <section class="section section-alt">
       <div class="container">
         <div class="section-head">
           <h2>Why Travel With Shivani Tours &amp; Travellers?</h2>
@@ -409,7 +449,7 @@
     </section>
 
     <!-- FAQ Accordion -->
-    <section class="section section-alt" id="faq">
+    <section class="section" id="faq">
       <div class="container faq-wrap">
         <div class="section-head">
           <h2>Frequently Asked Questions</h2>
@@ -473,8 +513,15 @@
   <!-- Contact & Footer -->
   <footer class="site-footer" id="contact">
     <div class="container footer-grid">
-      <div>
-        <h3 class="footer-brand">Shivani <span>Tours &amp; Travellers</span></h3>
+      <div class="footer-about">
+        <div class="footer-brand-wrap">
+          <img
+            src="assets/Shivani_Logo.png"
+            alt="Shivani Tours and Travellers Logo"
+            class="footer-logo"
+          />
+          <h3 class="footer-brand">Shivani <span>Tours &amp; Travellers</span></h3>
+        </div>
         <p>Reliable 24/7 AC CNG cab service in Pune for airport transfers, intercity one-way drops, and family outstation tours.</p>
       </div>
 
@@ -484,6 +531,7 @@
           <li><a href="#services">Services</a></li>
           <li><a href="#routes">Popular Routes</a></li>
           <li><a href="#fleet">Our Fleet</a></li>
+          <li><a href="#gallery">Gallery</a></li>
           <li><a href="#fare">Fare Estimator</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
@@ -525,5 +573,13 @@
   >
     WhatsApp Us
   </a>
+
+  <!-- Image Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close image preview" type="button">&times;</button>
+    <img src="" alt="" id="lightbox-img" />
+    <p id="lightbox-caption"></p>
+  </div>
 </body>
 </html>
+<!-- END OF INDEX.HTML -->

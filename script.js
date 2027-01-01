@@ -99,6 +99,12 @@ const estWhatsappBtn = document.getElementById("est-whatsapp-btn");
 
 let latestEstimateSummary = "";
 
+const DEFAULT_KM = {
+  roundtrip: 300,
+  oneway: 150,
+  local: 80,
+};
+
 function updateFareEstimate() {
   if (!estTrip || !estKm || !estResult || !estNote) return;
 
@@ -108,19 +114,19 @@ function updateFareEstimate() {
   let note = "";
 
   if (type === "roundtrip") {
-    const billedKm = Math.max(250, rawKm);
-    fare = billedKm * 12;
-    note = `Estimated for ${billedKm} km (min 250 km/day @ ₹12/km). Toll, parking & night charges extra.`;
+    const billedKm = Math.max(300, rawKm);
+    fare = billedKm * 14;
+    note = `Estimated for ${billedKm} km (min 300 km/day @ ₹14/km). Toll, parking & night charges extra.`;
     latestEstimateSummary = `Outstation Round Trip (~${rawKm} km), approx. ₹${fare.toLocaleString("en-IN")}`;
   } else if (type === "oneway") {
     const billedKm = Math.max(150, rawKm);
-    fare = billedKm * 14;
-    note = `Estimated for ${billedKm} km (min 150 km @ ₹14/km). Toll & parking extra as actuals.`;
+    fare = billedKm * 15;
+    note = `Estimated for ${billedKm} km (min 150 km @ ₹15/km). Toll & parking extra as actuals.`;
     latestEstimateSummary = `Intercity One-Way Drop (~${rawKm} km), approx. ₹${fare.toLocaleString("en-IN")}`;
   } else {
     const extraKm = Math.max(0, rawKm - 80);
-    fare = 1800 + extraKm * 13;
-    note = `Base ₹1,800 (8 Hr / 80 Km)${extraKm > 0 ? ` + ${extraKm} extra km @ ₹13/km` : ""}. Parking extra.`;
+    fare = 2100 + extraKm * 14;
+    note = `Base ₹2,100 (8 Hr / 80 Km)${extraKm > 0 ? ` + ${extraKm} extra km @ ₹14/km` : ""}. Parking extra.`;
     latestEstimateSummary = `Pune Local Package (~${rawKm} km), approx. ₹${fare.toLocaleString("en-IN")}`;
   }
 
@@ -129,7 +135,11 @@ function updateFareEstimate() {
 }
 
 if (estTrip && estKm) {
-  estTrip.addEventListener("change", updateFareEstimate);
+  estTrip.addEventListener("change", () => {
+    estKm.value = DEFAULT_KM[estTrip.value] || 150;
+    updateFareEstimate();
+  });
+
   estKm.addEventListener("input", updateFareEstimate);
   updateFareEstimate();
 }
@@ -146,12 +156,15 @@ const faqItems = document.querySelectorAll(".faq-item");
 
 faqItems.forEach((item) => {
   const questionBtn = item.querySelector(".faq-question");
+  if (!questionBtn) return;
+
   questionBtn.addEventListener("click", () => {
     const isAlreadyOpen = item.classList.contains("open");
 
     faqItems.forEach((other) => {
       other.classList.remove("open");
-      other.querySelector(".faq-question").setAttribute("aria-expanded", "false");
+      const otherBtn = other.querySelector(".faq-question");
+      if (otherBtn) otherBtn.setAttribute("aria-expanded", "false");
     });
 
     if (!isAlreadyOpen) {
@@ -166,3 +179,41 @@ const yearEl = document.getElementById("current-year");
 if (yearEl) {
   yearEl.textContent = new Date().getFullYear();
 }
+
+// 8. Gallery Lightbox Modal
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+const lightboxCaption = document.getElementById("lightbox-caption");
+const lightboxClose = document.getElementById("lightbox-close");
+
+function closeLightbox() {
+  if (lightbox) lightbox.classList.remove("open");
+}
+
+if (lightbox && lightboxImg && lightboxCaption) {
+  document.querySelectorAll(".gallery-item").forEach((item) => {
+    item.addEventListener("click", () => {
+      const img = item.querySelector("img");
+      if (!img) return;
+
+      const caption = item.querySelector("figcaption");
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightboxCaption.textContent = caption ? caption.textContent : "";
+      lightbox.classList.add("open");
+    });
+  });
+
+  if (lightboxClose) {
+    lightboxClose.addEventListener("click", closeLightbox);
+  }
+
+  lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox) closeLightbox();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeLightbox();
+  });
+}
+// END OF SCRIPT.JS
