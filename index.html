@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Shivani Tours and Travellers | Pune Cab Service &amp; Outstation Taxi</title>
+  <meta
+    name="description"
+    content="Book reliable AC Hyundai Aura CNG cabs in Pune for Mumbai Airport drops, Mahabaleshwar, Shirdi, Lonavala, and outstation family trips with Shivani Tours and Travellers."
+  />
+  <meta
+    name="keywords"
+    content="Pune cab service, Pune to Mumbai airport taxi, outstation cab Pune, Mahabaleshwar cab from Pune, Shivani Tours and Travellers"
+  />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="Shivani Tours and Travellers | Pune &amp; Outstation Cab Service" />
+  <meta
+    property="og:description"
+    content="24/7 AC Hyundai Aura CNG cabs in Pune for airport transfers, one-way drops, and family tours. Instant WhatsApp booking."
+  />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TaxiService",
+      "name": "Shivani Tours and Travellers",
+      "telephone": "+91-8552964364",
+      "areaServed": {
+        "@type": "City",
+        "name": "Pune"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Pune",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "description": "AC CNG sedan cab service in Pune for airport transfers, one-way intercity drops, and outstation tour packages."
+    }
+  </script>
+</head>
+<body>
+  <!-- Sticky Navbar -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        Shivani <span>Tours &amp; Travellers</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        &#9776;
+      </button>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#routes">Routes</a>
+        <a href="#fleet">Fleet</a>
+        <a href="#fare">Fare Estimate</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:+918552964364" class="btn btn-primary nav-cta">Call Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero + Quick Booking Form -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">24/7 Pune &amp; Outstation Cab Service</span>
+          <h1>Safe, Reliable AC Cab Service in Pune</h1>
+          <p class="hero-sub">
+            Book a clean Hyundai Aura AC CNG sedan for Pune Airport transfers,
+            Mumbai one-way drops, Mahabaleshwar, Shirdi, and family outstation trips.
+          </p>
+
+          <ul class="hero-highlights">
+            <li>Commercial Yellow-Plate Vehicle</li>
+            <li>On-Time Doorstep Pickup Across Pune</li>
+            <li>Transparent Billing &amp; Direct Owner Support</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a href="tel:+918552964364" class="btn btn-primary">Call +91 85529 64364</a>
+            <a href="#routes" class="btn btn-outline">Explore Routes</a>
+          </div>
+        </div>
+
+        <div class="booking-card">
+          <h2>Quick Booking Enquiry</h2>
+          <p class="form-note">Get an instant fare quote directly on WhatsApp.</p>
+
+          <form id="quick-booking-form" novalidate>
+            <div class="form-group">
+              <label for="trip-type">Trip Type</label>
+              <select id="trip-type" name="tripType" required>
+                <option value="One-Way Drop">One-Way Drop</option>
+                <option value="Round Trip">Round Trip</option>
+                <option value="Airport Transfer">Airport Transfer</option>
+                <option value="Pune Local">Pune Local</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="pickup">Pickup Location</label>
+              <input
+                type="text"
+                id="pickup"
+                name="pickup"
+                placeholder="e.g., Kondhwa / Katraj, Pune"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="drop">Drop / Destination</label>
+              <input
+                type="text"
+                id="drop"
+                name="drop"
+                placeholder="e.g., Mumbai Airport / Mahabaleshwar"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="travel-date">Travel Date</label>
+              <input type="date" id="travel-date" name="travelDate" required />
+            </div>
+
+            <button type="submit" class="btn btn-whatsapp btn-full">
+              Get Instant Quote on WhatsApp
+            </button>
+            <p id="form-msg" class="form-msg" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Our Travel Services</h2>
+          <p>Comfortable, punctual cab services tailored for daily, business, and family travel from Pune.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">&#9992;</div>
+            <h3>Pune Local &amp; Airport Transfers</h3>
+            <p>On-time pickups and drops for Pune Airport, Pune Railway Station, corporate meetings, and full-day local travel.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">&#128664;</div>
+            <h3>Intercity One-Way Drops</h3>
+            <p>Pay only for one-way travel to Mumbai, Mumbai Airport (T1/T2), Nashik, Shirdi, or Kolhapur with zero hidden charges.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">&#9968;</div>
+            <h3>Family &amp; Pilgrimage Tours</h3>
+            <p>Customized 1-day and multi-day round-trip packages for hill stations, beaches, and Jyotirlinga temple darshan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Routes with Filter Tabs -->
+    <section class="section section-alt" id="routes">
+      <div class="container">
+        <div class="section-head">
+          <h2>Popular Routes &amp; Tour Packages</h2>
+          <p>Filter by trip category and book directly on WhatsApp in one tap.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter routes by category">
+          <button class="filter-btn active" data-filter="all" type="button">All Routes</button>
+          <button class="filter-btn" data-filter="oneway" type="button">One-Way Drops</button>
+          <button class="filter-btn" data-filter="roundtrip" type="button">Weekend &amp; Round Trip</button>
+          <button class="filter-btn" data-filter="pilgrimage" type="button">Pilgrimage Tours</button>
+        </div>
+
+        <div class="grid-3" id="routes-grid">
+          <article class="card route-card" data-category="oneway">
+            <span class="route-tag">One-Way</span>
+            <h3>Pune &#8594; Mumbai &amp; Airport</h3>
+            <p class="route-meta">~155 km &bull; 3 to 3.5 hrs via Expressway</p>
+            <p>Direct doorstep pickup to Mumbai T1/T2 Airport, Navi Mumbai, Thane, or South Mumbai.</p>
+            <button class="btn btn-whatsapp btn-full route-book-btn" data-route="Pune to Mumbai / Mumbai Airport (One-Way)" type="button">
+              Get Quote on WhatsApp
+            </button>
+          </article>
+
+          <article class="card route-card" data-category="roundtrip">
+            <span class="route-tag">2 Days / 1 Night</span>
+            <h3>Mahabaleshwar &amp; Panchgani</h3>
+            <p class="route-meta">~260 km Round Trip &bull; AC CNG Sedan</p>
+            <p>Covers Table Land, Mapro Garden, Venna Lake, Arthur's Seat, Wilson Point &amp; Old Mahabaleshwar.</p>
+            <button class="btn btn-whatsapp btn-full route-book-btn" data-route="Pune to Mahabaleshwar & Panchgani (2D/1N Package)" type="button">
+              Get Quote on WhatsApp
+            </button>
+          </article>
+
+          <article class="card route-card" data-category="pilgrimage">
+            <span class="route-tag">Pilgrimage</span>
+            <h3>Shirdi &amp; Shani Shingnapur</h3>
+            <p class="route-meta">~420 km Round Trip &bull; Same-Day / 2-Day</p>
+            <p>Peaceful family temple trip to Sai Baba Temple and Shani Shingnapur with flexible waiting time.</p>
+            <button class="btn btn-whatsapp btn-full route-book-btn" data-route="Pune to Shirdi & Shani Shingnapur Darshan" type="button">
+              Get Quote on WhatsApp
+            </button>
+          </article>
+
+          <article class="card route-card" data-category="roundtrip">
+            <span class="route-tag">Weekend</span>
+            <h3>Lonavala &amp; Khandala</h3>
+            <p class="route-meta">~140 km Round Trip &bull; 1-Day Sightseeing</p>
+            <p>Explore Bhushi Dam, Tiger Point, Karla Caves, and Wax Museum at your own comfortable pace.</p>
+            <button class="btn btn-whatsapp btn-full route-book-btn" data-route="Pune to Lonavala & Khandala (1-Day Trip)" type="button">
+              Get Quote on WhatsApp
+            </button>
+          </article>
+
+          <article class="card route-card" data-category="pilgrimage">
+            <span class="route-tag">Jyotirlinga</span>
+            <h3>Bhimashankar &amp; Trimbakeshwar</h3>
+            <p class="route-meta">Custom 1-Day or 2-Day Darshan</p>
+            <p>Experienced highway and ghat driving for comfortable Jyotirlinga visits with senior citizens and families.</p>
+            <button class="btn btn-whatsapp btn-full route-book-btn" data-route="Pune to Bhimashankar / Trimbakeshwar Darshan" type="button">
+              Get Quote on WhatsApp
+            </button>
+          </article>
+
+          <article class="card route-card" data-category="pilgrimage">
+            <span class="route-tag">Outstation</span>
+            <h3>Indore, Ujjain &amp; Omkareshwar</h3>
+            <p class="route-meta">Multi-Day Spiritual Tour Package</p>
+            <p>Complete spiritual itinerary covering Mahakaleshwar, Kal Bhairav, Omkareshwar &amp; Indore city sights.</p>
+            <button class="btn btn-whatsapp btn-full route-book-btn" data-route="Pune to Indore, Ujjain & Omkareshwar Tour" type="button">
+              Get Quote on WhatsApp
+            </button>
+          </article>
+
+          <article class="card route-card" data-category="oneway">
+            <span class="route-tag">One-Way</span>
+            <h3>Pune &#8594; Nashik / Kolhapur</h3>
+            <p class="route-meta">210–235 km &bull; Direct Highway Drop</p>
+            <p>Smooth intercity one-way or return rides for business trips, temple visits, or family functions.</p>
+            <button class="btn btn-whatsapp btn-full route-book-btn" data-route="Pune to Nashik / Kolhapur Cab" type="button">
+              Get Quote on WhatsApp
+            </button>
+          </article>
+
+          <article class="card route-card" data-category="roundtrip">
+            <span class="route-tag">Beach Trip</span>
+            <h3>Pune &#8594; Alibag Weekend</h3>
+            <p class="route-meta">~290 km Round Trip &bull; 1–2 Days</p>
+            <p>Hassle-free coastal getaway covering Alibag Beach, Varsoli, Kashid, and Kolaba Fort.</p>
+            <button class="btn btn-whatsapp btn-full route-book-btn" data-route="Pune to Alibag Weekend Trip" type="button">
+              Get Quote on WhatsApp
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fleet Spotlight -->
+    <section class="section" id="fleet">
+      <div class="container">
+        <div class="section-head">
+          <h2>Our Fleet</h2>
+          <p>Well-maintained, clean, commercial-permit vehicles inspected before every trip.</p>
+        </div>
+
+        <div class="fleet-card">
+          <div class="fleet-visual">
+            <span class="plate-badge">MH Commercial Yellow Plate</span>
+            <div class="car-graphic" aria-hidden="true">
+              <svg viewBox="0 0 220 90" width="200" height="82" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M26 56L42 30C46 24 53 20 62 20H142C152 20 160 25 166 33L182 52H196C203 52 208 57 208 64V68H14V62C14 58 19 56 26 56Z" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
+                <path d="M54 28H102V48H39L54 28Z" fill="#bae6fd"/>
+                <path d="M110 28H143C149 28 154 31 158 36L167 48H110V28Z" fill="#bae6fd"/>
+                <circle cx="56" cy="69" r="14" fill="#0f172a"/>
+                <circle cx="56" cy="69" r="6" fill="#cbd5e1"/>
+                <circle cx="166" cy="69" r="14" fill="#0f172a"/>
+                <circle cx="166" cy="69" r="6" fill="#cbd5e1"/>
+                <rect x="92" y="55" width="34" height="9" rx="2" fill="#facc15" stroke="#0f172a" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <p class="fleet-caption">White Hyundai Aura AC CNG Sedan</p>
+          </div>
+
+          <div class="fleet-details">
+            <span class="badge badge-dark">Primary Vehicle</span>
+            <h3>Hyundai Aura AC CNG Sedan</h3>
+            <p>
+              Ideal for airport drops, corporate rides, couples, and small families looking for a smooth,
+              economical, and comfortable highway journey.
+            </p>
+
+            <ul class="spec-grid">
+              <li><strong>Seating:</strong> 4 Passengers + 1 Driver</li>
+              <li><strong>Comfort:</strong> Powerful Front &amp; Rear AC</li>
+              <li><strong>Luggage:</strong> Spacious Sedan Boot + Carrier Option</li>
+              <li><strong>Safety:</strong> Verified Driver &amp; Commercial Permit</li>
+            </ul>
+
+            <p class="fleet-note">
+              Need a <strong>7-Seater SUV (Ertiga / Innova)</strong> for a larger group? Message us on WhatsApp for partner availability.
+            </p>
+
+            <button class="btn btn-primary route-book-btn" data-route="Hyundai Aura AC CNG Sedan Booking" type="button">
+              Book Hyundai Aura Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Fare Estimator -->
+    <section class="section section-alt" id="fare">
+      <div class="container">
+        <div class="section-head">
+          <h2>Quick Fare Estimator</h2>
+          <p>Check an approximate trip estimate in seconds before confirming your final quote.</p>
+        </div>
+
+        <div class="estimator-box">
+          <div class="estimator-controls">
+            <div class="form-group">
+              <label for="est-trip">Select Trip Type</label>
+              <select id="est-trip">
+                <option value="roundtrip">Outstation Round Trip (Approx. &#8377;12/km, min 250 km)</option>
+                <option value="oneway">Intercity One-Way Drop (Approx. &#8377;14/km, min 150 km)</option>
+                <option value="local">Pune Local 8 Hr / 80 Km Package (Base &#8377;1,800)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="est-km">Estimated Distance (km)</label>
+              <input type="number" id="est-km" value="250" min="10" max="3000" step="10" />
+            </div>
+          </div>
+
+          <div class="estimator-output">
+            <span class="est-label">Approximate Fare</span>
+            <div class="est-price" id="est-result">&#8377;3,000</div>
+            <p class="est-note" id="est-note">
+              Estimated for 250 km round trip. Toll, parking, state tax &amp; night driver allowance extra as applicable.
+            </p>
+            <button class="btn btn-whatsapp" id="est-whatsapp-btn" type="button">
+              Confirm Exact Fare on WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Why Travel With Shivani Tours &amp; Travellers?</h2>
+        </div>
+
+        <div class="grid-4">
+          <article class="trust-card">
+            <h3>On-Time Pickups</h3>
+            <p>Punctual early-morning airport and outstation pickups across Kondhwa, Katraj, Swargate, and all of Pune.</p>
+          </article>
+
+          <article class="trust-card">
+            <h3>Clean &amp; Well-Maintained</h3>
+            <p>Freshly cleaned cabin, smooth AC, and regular vehicle servicing before every highway run.</p>
+          </article>
+
+          <article class="trust-card">
+            <h3>Transparent Pricing</h3>
+            <p>Clear kilometer, toll, and parking details shared upfront on WhatsApp—no last-minute surprises.</p>
+          </article>
+
+          <article class="trust-card">
+            <h3>Direct Support</h3>
+            <p>Speak directly with the owner and driver for smooth coordination throughout your journey.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section section-alt" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" type="button">
+              <span>How do I confirm my cab booking?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Simply fill out the Quick Booking form or tap any WhatsApp button. Once we confirm availability and final fare, your driver and vehicle details are shared directly on WhatsApp.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" type="button">
+              <span>Are toll, parking, and state taxes included in the per-km rate?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Toll, airport/hotel parking, and interstate border taxes are charged at actuals (based on receipts/FASTag), or we can give you an all-inclusive fixed package quote upfront.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" type="button">
+              <span>Do you offer early-morning Pune to Mumbai Airport drops?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, we operate 24/7 including 2 AM–5 AM airport pickups across Pune so you reach Mumbai T1 or T2 well before check-in.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" type="button">
+              <span>What payment methods do you accept?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>We accept UPI (GPay, PhonePe, Paytm), direct bank transfer, and cash upon trip completion.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" type="button">
+              <span>Can we customize our sightseeing stops during a family trip?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Absolutely. You can add food halts, temple stops, or viewpoint detours along your route—just let us know while booking.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact & Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <h3 class="footer-brand">Shivani <span>Tours &amp; Travellers</span></h3>
+        <p>Reliable 24/7 AC CNG cab service in Pune for airport transfers, intercity one-way drops, and family outstation tours.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#routes">Popular Routes</a></li>
+          <li><a href="#fleet">Our Fleet</a></li>
+          <li><a href="#fare">Fare Estimator</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact &amp; Booking</h4>
+        <ul class="footer-links">
+          <li>Location: Pune, Maharashtra</li>
+          <li>Hours: Open 24/7</li>
+          <li>Primary: <a href="tel:+918552964364">+91 85529 64364</a></li>
+          <li>Alternate: <a href="tel:+917387540539">+91 73875 40539</a></li>
+        </ul>
+        <a
+          href="https://wa.me/918552964364?text=Hello%20Shivani%20Tours%20and%20Travellers%2C%20I%20would%20like%20to%20book%20a%20cab."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-whatsapp footer-cta"
+        >
+          Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="current-year">2027</span> Shivani Tours and Travellers, Pune. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/918552964364?text=Hello%20Shivani%20Tours%20and%20Travellers%2C%20I%20need%20a%20cab%20quote."
+    class="floating-wa"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp"
+  >
+    WhatsApp Us
+  </a>
+</body>
+</html>
